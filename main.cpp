@@ -21,9 +21,19 @@ int main(int argc, char* argv[])
         return 1;
     }
 
-    cout<<"datoteka odprta"<<endl;
+    vector<unsigned char> A;
+    int num;
+
+    while(input>>num)
+    {
+        A.push_back((unsigned char)num);
+    }
+
 
     input.close();
+
+    cout<<"Prebrano: "<<A.size()<<" stevil"<<endl;
+
     return 0;
 
 }
